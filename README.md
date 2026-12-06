@@ -163,4 +163,4 @@ python make_readme_charts.py                          # regenerates the charts i
 | Analytical practice | Validating data by reverse-calculation, handling skew, separating statistical from practical significance, balancing model metrics against business interpretability |
 
 ---
-*Author: [Your Name] · [GitHub](https://github.com/yiyenhuangkr) · [LinkedIn](#)*
+*Author: [Iris Huang] · [GitHub](https://github.com/yiyenhuangkr) · [LinkedIn](https://www.linkedin.com/in/yiyen-huang/)
